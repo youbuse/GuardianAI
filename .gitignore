@@ -1,0 +1,51 @@
+# Build outputs
+bin/
+obj/
+*.pdb
+*.dll
+*.exe
+*.zip
+*.msi
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+Thumbs.db
+.DS_Store
+
+# NuGet
+packages/
+.nuget/
+project.assets.json
+*.lock.json
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+*.coverage
+
+# Environment
+.env
+.env.local
+appsettings.local.json
+
+# Backup
+*.bak
+*.backup

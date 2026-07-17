@@ -1,0 +1,14 @@
+<Application x:Class="GuardianAI.UI.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:GuardianAI.UI"
+             xmlns:conv="clr-namespace:GuardianAI.UI.Converters"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+         <conv:InverseBoolConverter x:Key="InverseBoolConverter"/>
+         <conv:FileChangeTypeToBrushConverter x:Key="FileChangeTypeToBrushConverter"/>
+         <conv:FileChangeTypeToDisplayConverter x:Key="FileChangeTypeToDisplayConverter"/>
+         <conv:AnomalyTypeToDisplayConverter x:Key="AnomalyTypeToDisplayConverter"/>
+         <conv:SeverityToBrushConverter x:Key="SeverityToBrushConverter"/>
+    </Application.Resources>
+</Application>
